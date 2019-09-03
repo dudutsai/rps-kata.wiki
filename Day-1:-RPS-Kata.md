@@ -4,7 +4,7 @@ Outline:
 Assignment:
 <what are we doing here>
 
-Goals:
+Notes:
 <order of tests>
 
 Extra Credit:
