@@ -1,4 +1,4 @@
-Overview:
+Outline:
 <purpose of this kata>
 
 Assignment:
