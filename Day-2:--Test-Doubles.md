@@ -1,7 +1,7 @@
 Outline: 
 <how to do test doubles>
 
-Goal:
+Assignment:
 <Make use of the provided format and write test double code>
 
 Notes:
