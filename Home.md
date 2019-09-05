@@ -1,7 +1,28 @@
-Welcome to the XP Workshop!
+# Welcome to the XP Workshop!
 
-Outline:
-<what are we here to do>
+# Schedule:
+## Day 1
+Intro
+Core Values
+Project Intro/User Interview
+User Centered Design
+TDD
+Code (rps kata)
+Retro
 
-Table of Contents
-<some links here>
+## Day 2
+Welcome
+Code (rps kata)
+SOLID Principle
+Test Doubles
+React 101
+Code (front end with doubles)
+Retro
+
+## Day 3
+Welcome
+Handling Change/User Interview
+Ubiquitous Language
+Code (refactor with ubiquitous language)
+Best Practices & Patterns Retro
+
