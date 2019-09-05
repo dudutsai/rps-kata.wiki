@@ -13,8 +13,8 @@
 ## Set up
 
 1. Checkout branch: day-2-mocks
-2. install modules
-3. run tests and validate 2 tests are failing
+1. install modules
+1. run tests and validate 2 tests are failing
 
 ## What you need to do
 
@@ -22,7 +22,7 @@ For this assignment we will practice using dependency inversion with test double
 
 **Don't forget to do TDD!**
 
-# Extra Credit:
+## Extra Credit:
 
 * Add in a history of matches.
 * Add in images for each throw.
