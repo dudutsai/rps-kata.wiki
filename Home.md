@@ -8,4 +8,4 @@ In this workshop, we will go over the basics of XP development and practicing sk
 * [Day 1](https://github.com/dudutsai/rps-kata/wiki/Day-1:-RPS-Kata)
 * [Day 2](https://github.com/dudutsai/rps-kata/wiki/Day-2:--Test-Doubles)
 * [Day 3](https://github.com/dudutsai/rps-kata/wiki/Day-3:-Refactoring-and-Ubiquitous-Language)
-* [Commands Cheatsheet]()
+* [Commands Cheatsheet](https://github.com/dudutsai/rps-kata/wiki/Commands-Cheatsheet)
