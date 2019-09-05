@@ -8,11 +8,26 @@
 * Retro
 
 # Assignment:
-
 Let's practice Test Driven Development! We want to write the logic for RPS by following the TDD cycle (Red, Green, Refactor).
 
-## Test Cases
-* 
+## Setup
+1. Clone the repository
+1. Open the project in your IDE
+1. Run tests and make sure that one (1) test is failing
 
-# Extra Credit:
-<something else to do>
+## Test Cases
+* Scissors vs Rock
+* Paper vs Rock
+* Paper vs Scissors
+* Rock vs Paper
+* Rock vs Scissors
+* Scissors vs Paper
+* Rock vs Rock
+* Scissors vs Scissors
+* Paper vs Paper
+
+## Extra Credit:
+Add test cases for:
+* Invalid vs Valid
+* Valid vs Invalid
+* Invalid vs Invalid
