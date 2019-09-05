@@ -1,8 +1,14 @@
-Outline:
-<stuff>
+# Schedule:
+* Welcome
+* Handling Change/User Interview
+* Ubiquitous Language
+* Code (refactor with ubiquitous language)
+* Best Practices & Patterns Retro
 
-Assignment:
-<do some refactoring>
+# Assignment:
+
+1. stuff
+1. more
 
 Notes:
 <notes here>
