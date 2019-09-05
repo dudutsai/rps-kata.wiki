@@ -1,11 +1,18 @@
-Outline:
-<purpose of this kata>
+# Schedule:
+* Intro
+* Core Values
+* Project Intro/User Interview
+* User Centered Design
+* TDD
+* Code (rps kata)
+* Retro
 
-Assignment:
-<what are we doing here>
+# Assignment:
 
-Notes:
-<order of tests>
+Let's practice Test Driven Development! We want to write the logic for RPS by following the TDD cycle (Red, Green, Refactor).
 
-Extra Credit:
+## Test Cases
+* 
+
+# Extra Credit:
 <something else to do>
