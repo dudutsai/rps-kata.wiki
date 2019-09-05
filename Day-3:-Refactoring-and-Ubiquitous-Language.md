@@ -6,12 +6,10 @@
 * Best Practices & Patterns Retro
 
 # Assignment:
+## Instructions
+1. Checkout branch: day-3-ul
+1. Install modules
+1. Run tests and observe that all tests currently pass
 
-1. stuff
-1. more
-
-Notes:
-<notes here>
-
-Extra Credit:
-<some more stuff>
+# What you need to do:
+You have been given legacy RPS code, written by a team that never conducted user interviews! Based on the user interviews, refactor the code to better reflect the team's ubiquitous language.
