@@ -11,7 +11,7 @@
 Let's practice Test Driven Development! We want to write the logic for RPS by following the TDD cycle (Red, Green, Refactor).
 
 ## Setup
-1. Clone the repository
+1. Clone the repository - `git clone https://github.com/dudutsai/rps-kata.git`
 1. Open the project in your IDE
 1. Run tests and make sure that one (1) test is failing
 
