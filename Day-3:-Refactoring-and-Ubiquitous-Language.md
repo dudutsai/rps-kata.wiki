@@ -13,3 +13,5 @@
 
 # What you need to do:
 You have been given legacy RPS code, written by a team that never conducted user interviews! Based on the user interviews, refactor the code to better reflect the team's ubiquitous language.
+
+[Commands Cheatsheet](https://github.com/dudutsai/rps-kata/wiki/Commands-Cheatsheet)
