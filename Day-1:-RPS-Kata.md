@@ -26,6 +26,8 @@ Let's practice Test Driven Development! We want to write the logic for RPS by fo
 * Scissors vs Scissors
 * Paper vs Paper
 
+[Commands Cheatsheet](https://github.com/dudutsai/rps-kata/wiki/Commands-Cheatsheet)
+
 ## Extra Credit:
 Add test cases for:
 * Invalid vs Valid
