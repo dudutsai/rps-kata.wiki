@@ -1,13 +1,13 @@
 # Commands Cheatsheet
 
-* Clone
+* Clone - 
 `git clone https://github.com/dudutsai/rps-kata.git`
 
-* Checkout 
+* Checkout - 
 `git checkout <branch-name>`
 
-* Install
+* Install - 
 `npm install`
 
-* Run tests
+* Run tests - 
 `npm test`
